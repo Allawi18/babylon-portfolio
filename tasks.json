@@ -1,0 +1,88 @@
+{
+  "project": "Babylon Portfolio",
+  "phases": [
+    {
+      "id": "phase-1",
+      "name": "المرحلة 1: هيكل HTML",
+      "tasks": [
+        { "id": "1.1", "title": "إنشاء ملف index.html بالهيكل الأساسي", "status": "pending" },
+        { "id": "1.2", "title": "إضافة قسم اللوح الطيني (Hero/About)", "status": "pending" },
+        { "id": "1.3", "title": "إضافة قسم مسلة حمورابي (Skills)", "status": "pending" },
+        { "id": "1.4", "title": "إضافة قسم بوابة عشتار (Projects)", "status": "pending" },
+        { "id": "1.5", "title": "إضافة قسم التواصل (Footer/Contact)", "status": "pending" },
+        { "id": "1.6", "title": "ربط Google Fonts الأربعة", "status": "pending" }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "name": "المرحلة 2: نظام الألوان + الخطوط + اللوح الطيني",
+      "tasks": [
+        { "id": "2.1", "title": "تطبيق CSS Variables للألوان الأساسية", "status": "pending" },
+        { "id": "2.2", "title": "تطبيق الخطوط على جميع المستويات (H1-H3 والنصوص)", "status": "pending" },
+        { "id": "2.3", "title": "تصميم خلفية الصفحة داكنة", "status": "pending" },
+        { "id": "2.4", "title": "بناء اللوح الطيني: خلفية طينية + clip-path حواف غير منتظمة", "status": "pending" },
+        { "id": "2.5", "title": "إضافة الظل الداخلي + النقش المسماري الزخرفي للوح", "status": "pending" },
+        { "id": "2.6", "title": "تنسيق الاسم + الوصف داخل اللوح", "status": "pending" },
+        { "id": "2.7", "title": "إضافة أيقونات السوشيال ميديا مع hover ذهبي", "status": "pending" },
+        { "id": "2.8", "title": "حركة fade-in + slide-up عند تحميل الصفحة", "status": "pending" }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "name": "المرحلة 3: مسلة حمورابي + بوابة عشتار",
+      "tasks": [
+        { "id": "3.1", "title": "بناء المسلة: كتلة عمودية زرقاء سومرية", "status": "pending" },
+        { "id": "3.2", "title": "إضافة 5 قوانين: HTML, CSS, JS, Python, Git", "status": "pending" },
+        { "id": "3.3", "title": "تنسيق القوانين: أرقام + أيقونات + أسماء + خطوط أفقية", "status": "pending" },
+        { "id": "3.4", "title": "تأثير hover ذهبي على كل قانون", "status": "pending" },
+        { "id": "3.5", "title": "بناء قوس بوابة عشتار في أعلى قسم المشاريع", "status": "pending" },
+        { "id": "3.6", "title": "إضافة الزخارف المربعة حول القوس", "status": "pending" },
+        { "id": "3.7", "title": "إضاءة ذهبية pulse animation على البوابة", "status": "pending" }
+      ]
+    },
+    {
+      "id": "phase-4",
+      "name": "المرحلة 4: حركات الطفو للمشاريع",
+      "tasks": [
+        { "id": "4.1", "title": "إنشاء بطاقات المشاريع الثلاثة", "status": "pending" },
+        { "id": "4.2", "title": "حركة float animation دائرية عشوائية لكل بطاقة", "status": "pending" },
+        { "id": "4.3", "title": "خلفية داكنة مع نجوم stars effect", "status": "pending" },
+        { "id": "4.4", "title": "حركة hover: البطاقة تتوقف والباقي يستمر", "status": "pending" }
+      ]
+    },
+    {
+      "id": "phase-5",
+      "name": "المرحلة 5: تفاعلات JavaScript",
+      "tasks": [
+        { "id": "5.1", "title": "Scroll reveal للمسلة: القوانين تظهر تدريجياً", "status": "pending" },
+        { "id": "5.2", "title": "Scroll reveal لبقية الأقسام", "status": "pending" },
+        { "id": "5.3", "title": "Click على بطاقة مشروع: توقف + تكبير + تفاصيل", "status": "pending" },
+        { "id": "5.4", "title": "زر إغلاق تفاصيل المشروع + إعادة الطفو", "status": "pending" },
+        { "id": "5.5", "title": "روابط واتساب وإيميل تفاعلية", "status": "pending" }
+      ]
+    },
+    {
+      "id": "phase-6",
+      "name": "المرحلة 6: Responsive + تحسينات نهائية",
+      "tasks": [
+        { "id": "6.1", "title": "موبايل < 480px: اللوح عرض كامل + خطوط أصغر", "status": "pending" },
+        { "id": "6.2", "title": "موبايل: مشروع واحد بالصف", "status": "pending" },
+        { "id": "6.3", "title": "تابلت 480-768px: اللوح 80% + مشروعين بالصف", "status": "pending" },
+        { "id": "6.4", "title": "شاشة كبيرة > 1024px: max-width expand", "status": "pending" },
+        { "id": "6.5", "title": "تسريع الأداء: will-change + GPU acceleration", "status": "pending" }
+      ]
+    },
+    {
+      "id": "phase-7",
+      "name": "المرحلة 7: نشر على Vercel",
+      "tasks": [
+        { "id": "7.1", "title": "إنشاء README.md بتعليمات التشغيل", "status": "pending" },
+        { "id": "7.2", "title": "رفع المشروع على GitHub", "status": "pending" },
+        { "id": "7.3", "title": "ربط Vercel مع GitHub ونشر الموقع", "status": "pending" },
+        { "id": "7.4", "title": "اختبار الموقع المنشور على الموبايل", "status": "pending" }
+      ]
+    }
+  ],
+  "errors": [],
+  "review": []
+}
